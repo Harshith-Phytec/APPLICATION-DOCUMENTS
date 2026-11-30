@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-11-24 10:08:53",
+  "project_path": "/home/sanjeevi/autodoc/projects/Fundamentals_of_RF_Wireless_Communication",
+  "project_name": "Fundamentals of RF Wireless Communication",
+  "data": {
+    "main_content_0_0": "Radio-frequency (RF) communication transports information by radiating an electromagnetic signal from a transmitting antenna and detecting it at a receiving antenna. In Wi-SUN Field Area Networks (FAN), neighbouring devices communicate over a radio link; multi-hop forwarding may then carry a packet through additional neighbours.",
+    "main_heading_0_0": "RF Communication Fundamentals",
+    "next": "",
+    "order_0_0": "",
+    "rst_active_index": "0",
+    "rst_file_name_0": "rstfile1",
+    "section_name_0": "",
+    "section_order_0": "0",
+    "slidebar_content_0_0": "",
+    "slidebar_heading_0_0": "",
+    "theme": "sphinx_rtd_theme",
+    "customization": "",
+    "page_width_width": "100",
+    "customization_data": "{\"page_width_width\":\"100%\"}",
+    "pdf_doc_title": "",
+    "team_activity_0": "Prepared By",
+    "team_name_0": "",
+    "team_email_0": "",
+    "team_company_0": "",
+    "pdf_team_data": "[]",
+    "project_path": "/home/sanjeevi/autodoc/projects/Fundamentals_of_RF_Wireless_Communication",
+    "custom_theme": ""
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "",
+  "pdf_team_data": []
+}
