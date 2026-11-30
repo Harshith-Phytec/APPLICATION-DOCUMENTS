@@ -1,0 +1,6 @@
+.wy-nav-content { max-width: 58rem !important; }
+.rst-content h1, .rst-content h2 { color: #183b50; }
+.rst-content p.rubric { color: #126963; }
+.rst-content table.docutils thead th { background: #e9f4f1; color: #183b50; }
+.wy-table-responsive table.docutils td, .wy-table-responsive table.docutils th { white-space: normal; }
+.rst-content figure { margin: 1.6rem 0; }
