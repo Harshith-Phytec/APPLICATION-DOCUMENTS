@@ -1,0 +1,10 @@
+{
+  "time":"2026-11-23T10:00:00Z",
+  "node":"meter-node-04",
+  "event":"parent_change",
+  "old_parent":"node-02",
+  "new_parent":"node-07",
+  "rssi_dbm":-82,
+  "join_state":"operational",
+  "sdk":"record-deployed-version"
+}
