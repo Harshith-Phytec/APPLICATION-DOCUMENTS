@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "node_id": "meter-04",
+  "seq": 1042,
+  "uptime_ms": 3456789,
+  "voltage_v": 229.7,
+  "current_a": 3.12,
+  "power_w": 683.9,
+  "quality": "valid"
+}
