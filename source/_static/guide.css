@@ -1,0 +1,14 @@
+.wy-side-nav-search, .wy-nav-top { background-color: #174f59; }
+.rst-content { max-width: 55rem; margin-inline: auto; }
+.rst-content h1, .rst-content h2 { color: #174f59; }
+.rst-content h1 { line-height: 1.18; }
+.rst-content h2 { margin-top: 1.5em; }
+.rst-content p.rubric { color: #174f59; font-weight: 700; }
+.rst-content table.docutils td, .rst-content table.docutils th {
+    white-space: normal;
+    vertical-align: top;
+    line-height: 1.45;
+    padding: .55rem .75rem;
+}
+.rst-content table.docutils thead th { background: #e9f2f2; color: #183f48; }
+.rst-content .highlight pre { font-size: .84rem; line-height: 1.5; }
